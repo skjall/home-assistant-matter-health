@@ -15,3 +15,6 @@ __pycache__/
 # The frontend is compiled into the image; the build output is never versioned.
 node_modules/
 matter_health/app/matter_health/web/static/
+
+# Guidance for the assistant stays local.
+CLAUDE.md
