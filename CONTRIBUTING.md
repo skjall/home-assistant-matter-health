@@ -22,8 +22,10 @@ They run in Docker on Python 3.14, the version the add-on ships, whatever the
 workstation has. The source is mounted read-only, the container has no network
 and runs as your own user; everything a run produces lands in `.artefakte/`.
 
-Test fixtures are invented. Never copy data from a real installation into a
-test - see "No data from a real installation" in [CLAUDE.md](CLAUDE.md).
+Test fixtures are invented. Nothing from a real installation goes into the
+repository: no device, person or room names, addresses, IDs or timestamps of a
+real incident, not in code, docs, tests or commit messages. Invent them:
+`Living Room Plug`, `fd00:db8::/64`.
 
 ## Frontend
 
